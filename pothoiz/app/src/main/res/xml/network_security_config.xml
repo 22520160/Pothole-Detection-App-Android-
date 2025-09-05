@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!--  <domain includeSubdomains="true">207.148.100.152</domain>-->
+       <domain includeSubdomains="true">api-pothoiz.onrender.com</domain>
+    </domain-config>
+</network-security-config>

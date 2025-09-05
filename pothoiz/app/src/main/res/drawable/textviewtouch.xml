@@ -1,0 +1,4 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:textColor="@color/button_pressed"/> <!-- Màu chữ khi nhấn -->
+    <item android:textColor="@color/button_default"/> <!-- Màu chữ mặc định -->
+</selector>

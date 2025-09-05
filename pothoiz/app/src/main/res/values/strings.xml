@@ -1,0 +1,79 @@
+<resources>
+    <string-array name="splash_quotes">
+        <item>Muốn nhanh thì phải từ từ</item>
+        <item>Xe không có thắng – chạy thẳng vào hòm.</item>
+        <item>Đi xe không mũ, lãnh đủ tang thương.</item>
+        <item>Hãy nói không với rượu, bia khi tham gia giao thông.</item>
+        <item>Chậm lại vài giây, hơn gây tai nạn.</item>
+        <item><![CDATA[Xi-nhan không phải là hâm, \n
+Xi-nhan để khỏi bị đâm vỡ đèn]]></item>
+        <item><![CDATA[Nhiễu điều phủ lấy giá gương, \n
+Chạy xe nhường nhịn, là thương chính mình!]]></item>
+        <item>Miếng cồn khởi nguồn tai nạn.</item>
+        <item><![CDATA[Nhường nhau không phải là hèn \n
+Nhường nhau để khỏi lách, lèn, kẹt xe.]]></item>
+        <item>Chạy xe nghênh ngông – là ông của quan tài, nạng gỗ.</item>
+    </string-array>
+    <string name="sign_up">Đăng kí</string>
+    <string name="username_error">Vui lòng nhập tên đăng nhập</string>
+    <string name="title_user_info">Thông tin người dùng</string>
+    <string name="label_username">Tên đăng nhập</string>
+    <string name="hint_username">Nhập tên đăng nhập</string>
+    <string name="label_email">Email</string>
+    <string name="hint_email">Nhập email</string>
+    <string name="label_password">Mật khẩu</string>
+    <string name="hint_password">Nhập mật khẩu</string>
+    <string name="button_save">Lưu</string>
+    <string name="weekly_summary">Trong 7 ngày qua bạn đã</string>
+    <string name="detected_potholes">Số ổ gà phát hiện</string>
+    <string name="distance_traveled">Quãng đường đã đi</string>
+    <string name="time_used">Thời gian sử dụng</string>
+    <string name="community_rank">Bạn đứng thứ 30 trong cộng đồng</string>
+    <string name="community_summary">Trong 7 ngày qua cộng đồng đã</string>
+    <string name="community_detected_potholes">Phát hiện 1000 ổ gà</string>
+    <string name="leaderboard">Bảng xếp hạng</string>
+    <string name="hours_24">24 giờ</string>
+    <string name="days_7">7 ngày</string>
+    <string name="month_1">1 tháng</string>
+    <string name="community_potholes_text">Số ổ gà phát hiện trong cộng đồng</string>
+    <string name="email_verification">Vui lòng xác thực qua Email\nđã đăng ký</string>
+    <string name="countdown_message">10 giây sẽ chuyển sang đăng nhập</string>
+    <string name="signup">Đăng kí</string>
+    <string name="username_hint">Tên đăng nhập</string>
+    <string name="password_strength_min">Mật khẩu phải có ít nhất 6 ký tự</string>
+    <string name="password_strength_uppercase">Mật khẩu phải có chữ in hoa</string>
+    <string name="password_strength_special">Mật khẩu phải có số và ký tự đặc biệt</string>
+    <string name="repeat_password_hint">Nhập lại mật khẩu</string>
+    <string name="password_mismatch">Mật khẩu không trùng khớp</string>
+    <string name="terms_and_conditions">Tôi hiểu và đồng ý với Chính sách Quyền riêng tư và các Điều khoản và điều kiện</string>
+    <string name="register">Đăng kí</string>
+    <string name="have_account">Đã có tài khoản</string>
+    <string name="login">Đăng nhập</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="no_account">Chưa có tài khoản?</string>
+    <string name="forgot_password">Quên mật khẩu</string>
+    <string name="enter_registered_email">Vui lòng nhập Email đã đăng kí</string>
+    <string name="email_error">Vui lòng nhập Email</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_map">Bản đồ</string>
+    <string name="nav_report">Báo cáo</string>
+    <string name="nav_user">Người dùng</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="register_button">Đăng kí tài khoản</string>
+    <string name="app_name">Pothoiz</string>
+    <string name="back_button">Back Button</string>
+    <string name="settings_title">Cài đặt</string>
+    <string name="user_icon">User Icon</string>
+    <string name="username_placeholder">Nguyen Van A</string>
+    <string name="email_placeholder">abc@gmail.com</string>
+    <string name="night_mode">Chế độ ban đêm</string>
+    <string name="night_mode_icon">Night Mode Icon</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="current_language">Tiếng Việt</string>
+    <string name="language_icon">Language Icon</string>
+    <string name="arrow_icon">Arrow Icon</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
